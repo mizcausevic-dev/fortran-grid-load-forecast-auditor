@@ -1,0 +1,43 @@
+{
+  "as_of": "2026-06-06T16:45:00Z",
+  "estate": "Grid load forecast, reserve margin, weather-drift, and outage-readiness lanes",
+  "lanes": [
+    {
+      "lane_id": "summer-peak-north",
+      "region": "North summer peak",
+      "forecast_mw": 4820,
+      "actual_mw": 5295,
+      "reserve_margin_percent": 7.2,
+      "weather_error_degrees": 6.5,
+      "outage_mw": 340,
+      "operator_override_count": 9,
+      "owner": "Load forecasting",
+      "next_action": "Rebaseline the peak-load model and attach reserve-margin actions before the next heat advisory."
+    },
+    {
+      "lane_id": "industrial-evening-ramp",
+      "region": "Industrial evening ramp",
+      "forecast_mw": 3160,
+      "actual_mw": 3425,
+      "reserve_margin_percent": 9.8,
+      "weather_error_degrees": 3.1,
+      "outage_mw": 180,
+      "operator_override_count": 5,
+      "owner": "Grid operations",
+      "next_action": "Separate industrial ramp assumptions from residential demand before the next operating plan."
+    },
+    {
+      "lane_id": "coastal-wind-shortfall",
+      "region": "Coastal wind shortfall",
+      "forecast_mw": 2280,
+      "actual_mw": 2360,
+      "reserve_margin_percent": 14.6,
+      "weather_error_degrees": 1.4,
+      "outage_mw": 60,
+      "operator_override_count": 1,
+      "owner": "Renewables desk",
+      "next_action": "Keep coastal wind forecast variance in the weekly renewable-readiness review."
+    }
+  ]
+}
+

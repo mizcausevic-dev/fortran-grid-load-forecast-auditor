@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fortran-grid-load-forecast-auditor"
+version = "0.1.0"
+description = "Grid load forecast auditor for demand variance, reserve pressure, weather drift, and operator-safe energy planning proof."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "AGPL-3.0-only"
+authors = [{ name = "Kinetic Gain" }]
+keywords = ["fortran", "grid", "forecasting", "energy", "utilities", "risk"]
+
+[project.scripts]
+fortran-grid-load-forecast-auditor = "fortran_grid_load_forecast_auditor.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["fortran_grid_load_forecast_auditor*"]
+
